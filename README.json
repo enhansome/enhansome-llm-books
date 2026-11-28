@@ -40,7 +40,7 @@
             "open_issues": 25,
             "owner": "chiphuyen",
             "repo": "aie-book",
-            "stars": 18437,
+            "stars": 18448,
             "topics": []
           },
           "first_seen": "2026-08-28T22:29:44.679Z"
@@ -61,7 +61,7 @@
             "open_issues": 5,
             "owner": "rasbt",
             "repo": "LLMs-from-scratch",
-            "stars": 109151,
+            "stars": 109190,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -202,7 +202,7 @@
             "open_issues": 50,
             "owner": "HandsOnLLM",
             "repo": "Hands-On-Large-Language-Models",
-            "stars": 30427,
+            "stars": 30435,
             "topics": [
               "artificial-intelligence",
               "book",
@@ -252,7 +252,7 @@
             "open_issues": 36,
             "owner": "PacktPublishing",
             "repo": "LLM-Engineers-Handbook",
-            "stars": 5445,
+            "stars": 5449,
             "topics": [
               "aws",
               "fine-tuning-llm",
@@ -427,7 +427,7 @@
             "open_issues": 1,
             "owner": "aburkov",
             "repo": "theLMbook",
-            "stars": 2196,
+            "stars": 2197,
             "topics": []
           },
           "first_seen": "2026-08-28T22:29:44.679Z"
@@ -437,7 +437,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:29:16.061Z",
+    "last_updated": "2026-11-28T20:23:51.276Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome LLM Books: Curated list of books on Large Language Models",
@@ -449,7 +449,7 @@
       "open_issues": 0,
       "owner": "Jason2Brownlee",
       "repo": "awesome-llm-books",
-      "stars": 2489,
+      "stars": 2490,
       "topics": [
         "awesome-list",
         "books",
