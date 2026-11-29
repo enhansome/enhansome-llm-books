@@ -40,7 +40,7 @@
             "open_issues": 25,
             "owner": "chiphuyen",
             "repo": "aie-book",
-            "stars": 18448,
+            "stars": 18459,
             "topics": []
           },
           "first_seen": "2026-08-28T22:29:44.679Z"
@@ -58,10 +58,10 @@
             "language": "Jupyter Notebook",
             "license": "NOASSERTION",
             "last_commit": "2026-11-26T15:25:17Z",
-            "open_issues": 5,
+            "open_issues": 9,
             "owner": "rasbt",
             "repo": "LLMs-from-scratch",
-            "stars": 109190,
+            "stars": 109286,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -202,7 +202,7 @@
             "open_issues": 50,
             "owner": "HandsOnLLM",
             "repo": "Hands-On-Large-Language-Models",
-            "stars": 30435,
+            "stars": 30478,
             "topics": [
               "artificial-intelligence",
               "book",
@@ -231,7 +231,7 @@
             "open_issues": 0,
             "owner": "springer-llms-deep-dive",
             "repo": "llms-deep-dive-tutorials",
-            "stars": 169,
+            "stars": 168,
             "topics": []
           },
           "first_seen": "2026-08-28T22:29:44.679Z"
@@ -252,7 +252,7 @@
             "open_issues": 36,
             "owner": "PacktPublishing",
             "repo": "LLM-Engineers-Handbook",
-            "stars": 5449,
+            "stars": 5451,
             "topics": [
               "aws",
               "fine-tuning-llm",
@@ -283,7 +283,7 @@
             "open_issues": 0,
             "owner": "IMJONEZZ",
             "repo": "LLMs-in-Production",
-            "stars": 161,
+            "stars": 162,
             "topics": []
           },
           "first_seen": "2026-08-28T22:29:44.679Z"
@@ -304,7 +304,7 @@
             "open_issues": 95,
             "owner": "nlp-with-transformers",
             "repo": "notebooks",
-            "stars": 4838,
+            "stars": 4837,
             "topics": []
           },
           "first_seen": "2026-08-28T22:29:44.679Z"
@@ -437,7 +437,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:23:51.276Z",
+    "last_updated": "2026-11-29T20:44:10.164Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome LLM Books: Curated list of books on Large Language Models",
@@ -449,7 +449,7 @@
       "open_issues": 0,
       "owner": "Jason2Brownlee",
       "repo": "awesome-llm-books",
-      "stars": 2490,
+      "stars": 2488,
       "topics": [
         "awesome-list",
         "books",
