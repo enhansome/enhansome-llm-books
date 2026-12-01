@@ -19,7 +19,7 @@
             "open_issues": 5,
             "owner": "cxbxmxcx",
             "repo": "GPT-Agents",
-            "stars": 265,
+            "stars": 266,
             "topics": []
           },
           "first_seen": "2026-08-28T22:29:44.679Z"
@@ -40,7 +40,7 @@
             "open_issues": 25,
             "owner": "chiphuyen",
             "repo": "aie-book",
-            "stars": 18459,
+            "stars": 18472,
             "topics": []
           },
           "first_seen": "2026-08-28T22:29:44.679Z"
@@ -61,7 +61,7 @@
             "open_issues": 9,
             "owner": "rasbt",
             "repo": "LLMs-from-scratch",
-            "stars": 109286,
+            "stars": 109359,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -165,7 +165,7 @@
             "open_issues": 0,
             "owner": "benman1",
             "repo": "generative_ai_with_langchain",
-            "stars": 1461,
+            "stars": 1462,
             "topics": [
               "agent",
               "chatgpt",
@@ -202,7 +202,7 @@
             "open_issues": 50,
             "owner": "HandsOnLLM",
             "repo": "Hands-On-Large-Language-Models",
-            "stars": 30478,
+            "stars": 30516,
             "topics": [
               "artificial-intelligence",
               "book",
@@ -346,7 +346,7 @@
             "open_issues": 2,
             "owner": "sinanuozdemir",
             "repo": "quick-start-guide-to-llms",
-            "stars": 399,
+            "stars": 400,
             "topics": [
               "agents",
               "ai",
@@ -437,7 +437,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T20:44:10.164Z",
+    "last_updated": "2026-12-01T02:46:24.128Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome LLM Books: Curated list of books on Large Language Models",
