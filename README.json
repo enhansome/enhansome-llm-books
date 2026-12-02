@@ -40,7 +40,7 @@
             "open_issues": 25,
             "owner": "chiphuyen",
             "repo": "aie-book",
-            "stars": 18472,
+            "stars": 18480,
             "topics": []
           },
           "first_seen": "2026-08-28T22:29:44.679Z"
@@ -58,10 +58,10 @@
             "language": "Jupyter Notebook",
             "license": "NOASSERTION",
             "last_commit": "2026-11-26T15:25:17Z",
-            "open_issues": 9,
+            "open_issues": 12,
             "owner": "rasbt",
             "repo": "LLMs-from-scratch",
-            "stars": 109359,
+            "stars": 109439,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -102,7 +102,7 @@
             "open_issues": 6,
             "owner": "PacktPublishing",
             "repo": "Building-LLM-Powered-Applications",
-            "stars": 422,
+            "stars": 423,
             "topics": []
           },
           "first_seen": "2026-08-28T22:29:44.679Z"
@@ -165,7 +165,7 @@
             "open_issues": 0,
             "owner": "benman1",
             "repo": "generative_ai_with_langchain",
-            "stars": 1462,
+            "stars": 1463,
             "topics": [
               "agent",
               "chatgpt",
@@ -199,10 +199,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-04-24T10:20:08Z",
-            "open_issues": 50,
+            "open_issues": 51,
             "owner": "HandsOnLLM",
             "repo": "Hands-On-Large-Language-Models",
-            "stars": 30516,
+            "stars": 30537,
             "topics": [
               "artificial-intelligence",
               "book",
@@ -231,7 +231,7 @@
             "open_issues": 0,
             "owner": "springer-llms-deep-dive",
             "repo": "llms-deep-dive-tutorials",
-            "stars": 168,
+            "stars": 169,
             "topics": []
           },
           "first_seen": "2026-08-28T22:29:44.679Z"
@@ -252,7 +252,7 @@
             "open_issues": 36,
             "owner": "PacktPublishing",
             "repo": "LLM-Engineers-Handbook",
-            "stars": 5451,
+            "stars": 5454,
             "topics": [
               "aws",
               "fine-tuning-llm",
@@ -304,7 +304,7 @@
             "open_issues": 95,
             "owner": "nlp-with-transformers",
             "repo": "notebooks",
-            "stars": 4837,
+            "stars": 4839,
             "topics": []
           },
           "first_seen": "2026-08-28T22:29:44.679Z"
@@ -427,7 +427,7 @@
             "open_issues": 1,
             "owner": "aburkov",
             "repo": "theLMbook",
-            "stars": 2197,
+            "stars": 2198,
             "topics": []
           },
           "first_seen": "2026-08-28T22:29:44.679Z"
@@ -437,7 +437,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T02:46:24.128Z",
+    "last_updated": "2026-12-02T11:00:24.227Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome LLM Books: Curated list of books on Large Language Models",
@@ -449,7 +449,7 @@
       "open_issues": 0,
       "owner": "Jason2Brownlee",
       "repo": "awesome-llm-books",
-      "stars": 2488,
+      "stars": 2491,
       "topics": [
         "awesome-list",
         "books",
